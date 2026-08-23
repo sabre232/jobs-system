@@ -1,5 +1,13 @@
 # Jobs-System (Community Edition)
 
+> English ｜ [中文](README.md)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.0.0-green.svg)]()
+[![No config](https://img.shields.io/badge/config-none-brightgreen.svg)]()
+
+[![Star History Chart](https://api.star-history.com/svg?repos=sabre232/jobs-system&type=Date)](https://star-history.com/#sabre232/jobs-system&Date)
+
 > There are a thousand clones that can recite Steve Jobs' quotes.
 > We turned "how he actually got to that line" into reproducible engineering.
 > Ask it "should I do this business?" — it won't hand you a ten-page report.
@@ -252,5 +260,7 @@ viability). The sample should pass all gates.
   before any commercial or external publication.
 
 ---
+
+Find this useful? ⭐ **Star it** so more people can find it.
 
 Author: Sabre
