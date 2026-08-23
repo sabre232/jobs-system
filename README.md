@@ -1,5 +1,13 @@
 # Jobs-System（社区版 · Community Edition）
 
+> 中文 ｜ [English](README.en.md)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.0.0-green.svg)]()
+[![No config](https://img.shields.io/badge/config-none-brightgreen.svg)]()
+
+[![Star History Chart](https://api.star-history.com/svg?repos=sabre232/jobs-system&type=Date)](https://star-history.com/#sabre232/jobs-system&Date)
+
 > 市面上有一千个会背语录的乔布斯。  
 > 我们把"他怎么想到那句话"这件事，做成了可复现的工程。  
 > 你问它"这生意该不该做"，它不给你十页报告，先甩你一句：  
@@ -114,5 +122,7 @@ Jobs-System 的骨架即乔布斯被反复验证过的思考方式本身。以�
 - 研究用途优先；任何商业或对外发布请自行评估合规与声誉风险。
 
 ---
+
+觉得有用？点个 ⭐ Star，让更多人看到它。
 
 作者：Sabre
